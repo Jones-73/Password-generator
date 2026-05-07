@@ -1,2 +1,14 @@
-# Password-generator
-A secure password generator that creates random strings of letters, numbers, and symbols. Shows off Python’s "random" and "string" libraries.
+# Password Generator (Python)
+```markdown
+# Password Generator 🔑
+A Python script that generates strong random passwords.
+
+## Features
+- Customizable length
+- Uses letters, numbers, and symbols
+- Quick and secure
+
+## Run
+```bash
+python password_generator.py
+
